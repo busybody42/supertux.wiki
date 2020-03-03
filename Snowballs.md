@@ -1,7 +1,8 @@
 The most basic of enemies, the run-of-the-mill **Mr. Snowball** is the average walking stompable badguy... They walk off platforms and have only 1 powerup-related trait: they're immune to the iceflower's freezing ability...
 
+Strategies and Editor usage
+***
 
-== Strategies and Editor usage ==
 
 In the editor, these guys can go almost anywhere when it comes to ice levels...
 There really isn't any strategy against these guys, aside from jumping on them and/or shooting a fireball/projectile at them. Only note is that they walk off platforms, and they can't be frozen...
@@ -16,4 +17,4 @@ SandSmartball: This is a Sandball that acts like the Smartball... They are disti
 
 Snowman: This enemy becomes a basic Snowball when hit once... invincibility and buttjumps are exceptions, but fireballs and basic stomps don't kill it fully... They do move slower than normal, though... 
 
-== Trivia ==
+=== Trivia ===
