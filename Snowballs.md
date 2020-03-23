@@ -34,5 +34,5 @@ There really isn't any strategy against these guys, aside from jumping on them a
 * The basic Mr. Snowball is one of the few enemies that was in Milestone 1.
 * There was an extra sprite folder in the github repository for older versions called "Fluffy," which was a purple basic snowball, though it only had the 3 walk sprites and a stomped sprite. 
   * It also didn't have an official .sprite file, so the sprites couldn't be animated in-game without further hacking.
-  * The sprites for Fluffy were removed on May 9th, 2016, because it wasn't used, wasn't really fluffy, and 
+  * The sprites for Fluffy were removed on May 9th, 2016, because it wasn't used, it "wasn't really fluffy," and 
     kinda looked like a Smartball. ![The deleted fluffy standing sprite](https://github.com/SuperTux/supertux/blob/f3598bc8d015fa36ac0272136cdfb3a8841f1e0a/data/images/creatures/mr_fluffy/left-1.png?raw=true)
