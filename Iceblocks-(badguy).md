@@ -10,6 +10,8 @@ It's recommended that you only place these enemies on lines of badguys, where th
 
 **Smartblock**: This enemy is the same, but doesn't always walk off platforms... aside from that, they're the same... near-identical strategies can be used here... but keep in mind they won't walk off most platforms... 
 
+![The Smartblock enemy, also called Mrs. Iceblock](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/mr_iceblock/smart_block/left-1.png?raw=true)
+
 **Armored Scarab**: This species is only seen in Waffle Desert... It's not technically a species, but it's similar in terms of traits and even some DNA is shared... Same strategies apply here, though...
 
 ### Trivia 
