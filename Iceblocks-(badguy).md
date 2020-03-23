@@ -15,3 +15,4 @@ It's recommended that you only place these enemies on lines of badguys, where th
 * The iceblocks actually slow down after being kicked, something that wasn't in Milestone 1... when it gets slow enough, they actually walk normally.
 * Running into an enemy while holding an iceblock kills both the iceblock and the other enemy, unless it was a boss.
   * If this happened in Milestone 1, the game would mistakenly give the player 0 points for the iceblock...
+* In version 0.3.1, there was a scrapped redesign for Mr. Iceblock that was scrapped in 0.3.3... ![The scrapped 0.3.1 redesign](https://github.com/SuperTux/supertux/blob/v0.3.1/data/images/creatures/mr_iceblock/left-1.png?raw=true)
